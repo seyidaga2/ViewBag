@@ -1,0 +1,13 @@
+﻿@using ViewBag.Models
+
+<ul>
+    @foreach (var car in (List<Car>)ViewData["cars"])
+    {
+        <h3>@car.Id.@car.Brand</h3>
+        <li>Model : @car.Model</li>
+        <li>Release Year : @car.ReleaseYear</li>
+    }
+</ul>
+
+<a href="Home/Result">Əməliyyatı icra et</a>
+

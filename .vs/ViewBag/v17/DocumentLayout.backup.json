@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15BD8204-0129-41F4-9B45-C56E7197F018}|ViewBag\\ViewBag.csproj|c:\\users\\seyid\\onedrive\\desktop\\viewbag\\viewbag\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15BD8204-0129-41F4-9B45-C56E7197F018}|ViewBag\\ViewBag.csproj|solutionrelative:viewbag\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15BD8204-0129-41F4-9B45-C56E7197F018}|ViewBag\\ViewBag.csproj|c:\\users\\seyid\\onedrive\\desktop\\viewbag\\viewbag\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15BD8204-0129-41F4-9B45-C56E7197F018}|ViewBag\\ViewBag.csproj|solutionrelative:viewbag\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15BD8204-0129-41F4-9B45-C56E7197F018}|ViewBag\\ViewBag.csproj|c:\\users\\seyid\\onedrive\\desktop\\viewbag\\viewbag\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15BD8204-0129-41F4-9B45-C56E7197F018}|ViewBag\\ViewBag.csproj|solutionrelative:viewbag\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15BD8204-0129-41F4-9B45-C56E7197F018}|ViewBag\\ViewBag.csproj|c:\\users\\seyid\\onedrive\\desktop\\viewbag\\viewbag\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15BD8204-0129-41F4-9B45-C56E7197F018}|ViewBag\\ViewBag.csproj|solutionrelative:viewbag\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15BD8204-0129-41F4-9B45-C56E7197F018}|ViewBag\\ViewBag.csproj|c:\\users\\seyid\\onedrive\\desktop\\viewbag\\viewbag\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15BD8204-0129-41F4-9B45-C56E7197F018}|ViewBag\\ViewBag.csproj|solutionrelative:viewbag\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\ViewBag\\Views\\Home\\Result.cshtml",
+              "RelativeDocumentMoniker": "ViewBag\\Views\\Home\\Result.cshtml",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\ViewBag\\Views\\Home\\Result.cshtml",
+              "RelativeToolTip": "ViewBag\\Views\\Home\\Result.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T07:09:36.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\ViewBag\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ViewBag\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\ViewBag\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ViewBag\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:50:11.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\ViewBag\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "ViewBag\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\ViewBag\\Models\\Car.cs",
+              "RelativeToolTip": "ViewBag\\Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:43:53.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\ViewBag\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ViewBag\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\ViewBag\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ViewBag\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:43:41.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\ViewBag\\Program.cs",
+              "RelativeDocumentMoniker": "ViewBag\\Program.cs",
+              "ToolTip": "C:\\Users\\seyid\\OneDrive\\Desktop\\ViewBag\\ViewBag\\Program.cs",
+              "RelativeToolTip": "ViewBag\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:42:52.154Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
